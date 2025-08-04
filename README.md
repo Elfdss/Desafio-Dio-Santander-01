@@ -1,7 +1,7 @@
-# Desafio-Dio-Santander-01
+# Desafio-Dio-Santander
 Nesse projeto criei um site utilizando tudo que aprendi no Curso de Front-end da Dio com o Santander.
 
-Modúlo 01 - Entendendo o Desafio 
+Desafio 01 - Entendendo o Desafio 
   A ideia deste Desafio de Projeto é elaborar um website, utilizando uma estrutura bem básica, utilizando tags aprendidas durante as aulas práticas:
    
   Utilizar todas as tags explicadas nas aulas: <h1> até <h6>, <p>, <mark>, <small>, <i>, <u>, <strong>, <ol>, <ul>, <li>, <a>, <hr>, <sub>, <sup>, <blockquote>;
